@@ -14,7 +14,7 @@ source:
     sha256: 24b70d95f4a499aacc349917344339992307eb50565324badb6e717ba53af2a3
 
 build:
-  number: 2
+  number: 3
   script:
     - if: win
       then: '"%R%" CMD INSTALL --build .'
